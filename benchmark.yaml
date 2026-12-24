@@ -1,0 +1,6 @@
+name: import-test
+title: Import Test
+description: temporary import test
+challenges:
+  - source: https://gitea.ctfy.io/examples/example-web-static-flag.git
+    ref: main
